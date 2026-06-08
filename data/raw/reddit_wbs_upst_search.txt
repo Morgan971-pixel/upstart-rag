@@ -1,0 +1,50 @@
+SOURCE: https://www.reddit.com/r/wallstreetbets/search/?q=UPST+upstart&sort=top&t=year
+SCRAPED: 2026-06-07
+SUBREDDIT: r/wallstreetbets
+QUERY: UPST upstart (top, past year)
+========================================================================
+
+Skip to main content
+UPST upstart - Reddit Search!
+Posts | Comments | Media
+Top · Past year
+Show results from all of Reddit
+
+$900k gain since April, $PATH will be my next play for you all to make fun of
+r/wallstreetbets · 9mo ago
+3K votes · 864 comments
+
+My picks 😂
+r/wallstreetbets · 3mo ago
+678 votes · 230 comments
+
+Weekly Earnings Thread 8/4 - 8/8
+r/wallstreetbets · 10mo ago
+375 votes · 4K comments
+
+UPST could 4x in just weeks
+r/wallstreetbets · 24d ago
+355 votes · 251 comments
+
+Weekly Earnings Thread 11/3 - 11/7
+r/wallstreetbets · 7mo ago
+315 votes · 2.9K comments
+
+UPST 365k YOLO
+r/wallstreetbets · 10mo ago
+63 votes · 60 comments
+
+UPST earnings play
+r/wallstreetbets · 7mo ago
+27 votes · 16 comments
+
+Subreddit: Created Jan 31, 2012 · Public · 3.5M members · 253K online
+
+POST URLS FOUND:
+https://www.reddit.com/r/wallstreetbets/comments/1nlhwor/900k_gain_since_april_path_will_be_my_next_play/
+https://www.reddit.com/r/wallstreetbets/comments/1rf07yg/my_picks/
+https://www.reddit.com/r/wallstreetbets/comments/1mezi88/weekly_earnings_thread_84_88/
+https://www.reddit.com/r/wallstreetbets/comments/1td35hz/upst_could_4x_in_just_weeks/
+https://www.reddit.com/r/wallstreetbets/comments/1okv6l7/weekly_earnings_thread_113_117/
+https://www.reddit.com/r/wallstreetbets/comments/1mosrex/upst_365k_yolo/
+https://www.reddit.com/r/wallstreetbets/comments/1okfdu3/upst_earnings_play/

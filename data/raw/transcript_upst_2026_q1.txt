@@ -1,0 +1,80 @@
+SOURCE URL: https://ir.upstart.com/news-releases/news-release-details/upstart-announces-first-quarter-2026-results
+
+Skip to content
+NASDAQ GS: UPST $29.74 -2.53 (-7.84%)
+
+Investor Relations
+
+Release Details
+Upstart Announces First Quarter 2026 Results
+May 5, 2026
+PDF Version
+
+SAN MATEO, Calif.--(BUSINESS WIRE)--May 5, 2026-- Upstart Holdings, Inc. (NASDAQ: UPST), the leading artificial intelligence (AI) lending marketplace, today announced financial results for the quarter ended March 31, 2026. Upstart will host a conference call and webcast at 1:30 p.m. Pacific Time today. An earnings presentation and link to the webcast are available at ir.upstart.com.
+
+“In Q1, we grew originations 61% and revenue 44% year-over-year - putting us comfortably on track to deliver on our full year outlook. We advanced our AI models, applied for a national bank charter, and grew rapidly in home and auto,” said Paul Gu, Co-founder and CEO. “As I begin my tenure as CEO, my focus is straightforward: build a high-growth, capital-efficient business that delivers strong long-term returns. The application of AI to credit is an unambiguous win for consumers, and we’re proud to be leading the way.”
+
+First Quarter 2026 Highlights
+
+Transaction Volume: 425,356 loans originated, up 77% year-over-year (“YoY”). Total originations were roughly $3.4 billion, up 61% YoY.
+Total Revenue: $308 million, up 44% YoY. Revenue from fees was $277 million, up 49% YoY.
+Loss from Operations: ($7.5) million, compared to ($4.5) million in Q1 2025.
+Net Loss: ($6.6) million, compared to ($2.4) million in Q1 2025. Diluted net loss per share was ($0.07) compared with ($0.03) in Q1 2025.
+Contribution Profit: $137 million, up 34% YoY. Contribution Margin was 50%, versus 55% in Q1 2025.
+Adjusted EBITDA: $40.5 million, down from $42.6 million in Q1 2025. Adjusted EBITDA Margin was 13%, down from 20% in Q1 2025.
+
+Financial Outlook
+
+For full-year 2026, Upstart continues to expect:
+
+Total Revenue of approximately $1.4 billion
+Revenue From Fees of approximately $1.3 billion
+Adjusted EBITDA (Margin % of Total Revenue) of approximately $294 million (21%)
+
+There is no change to the Company’s 2025-2028 targets previously shared on February 10, 2026:
+
+2025 - 2028 Total Revenue CAGR: Approximately 35%
+2028 Adjusted EBITDA Margin: Approximately 25%
+
+Conference Call and Webcast Information
+
+Live Conference Call and Webcast at 1:30 p.m. PT on May 5, 2026. To access the call in the United States and Canada: 800-330-6710, conference code 7983833. To access the call outside of the United States and Canada: +1 312-471-1353, conference code 7983833. A webcast is available at ir.upstart.com.
+Event Replay: A webcast of the event will be archived for one year at ir.upstart.com.
+
+About Upstart
+
+Upstart (NASDAQ: UPST) is the leading AI lending marketplace, connecting millions of consumers to more than 100 banks and credit unions that leverage Upstart’s AI models and cloud applications to deliver superior credit products. With Upstart AI, lenders can approve more borrowers at lower rates while delivering the exceptional digital-first experience customers demand. More than 90% of loans are fully automated, with no human intervention by Upstart. Founded in 2012, Upstart’s platform includes personal loans, automotive retail and refinance loans, home equity lines of credit, and Upstart’s new Cash Line product, a revolving line of credit. Upstart is based in San Mateo, California.
+
+Forward-Looking Statements
+
+This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including, but not limited to, statements regarding our outlook for the full-year of 2026 and beyond. These statements may include words such as “anticipate”, “becoming”, “believe”, “can have”, “continue”, “could”, “estimate”, “expect”, “intend”, “likely”, “look forward”, “may”, “ongoing,” “plan”, “potential”, “predict”, “project”, “should”, “target”, “will”, “would,” or the negative of these terms or other words and terms of similar meaning in connection with any discussion of the timing or nature of future operating or financial performance or other events that do not relate strictly to historical or current facts. Forward-looking statements give our current expectations and projections relating to our financial condition; macroeconomic factors; plans; objectives; product development; growth opportunities and the sustainability of our business and market position; assumptions; risks; future performance; business; investments; and results of operations, including revenue (including revenue from fees and net interest income (loss)), contribution margin, net income (loss), Adjusted EBITDA, basic weighted-average share count, and diluted weighted-average share count. Forward-looking statements are based on information available at the time those statements are made or management’s good faith beliefs and assumptions as of that time with respect to future events, including assumptions regarding macroeconomic conditions, credit performance, funding availability, and competitive dynamics, and are subject to risks and uncertainties that could cause actual performance or results to differ materially from those expressed in, or suggested by, the forward-looking statements. Forward-looking statements should not be read as a guarantee of future performance or results. Neither we nor any other person assumes responsibility for the accuracy and completeness of any of these forward-looking statements. We undertake no obligation to update or revise any forward-looking statement as a result of new information, future events or otherwise, except as otherwise required by law.
+
+More information about factors that could affect our results of operations and risks and uncertainties are provided in our public filings with the Securities and Exchange Commission (the “SEC”), including “Risk Factors” in our most recent Annual Report on Form 10-K and Quarterly Reports on Form 10-Q, copies of which may be obtained by visiting our investor relations website at ir.upstart.com or the SEC’s website at www.sec.gov. These risks and uncertainties include, but are not limited to, our ability to manage the adverse effects of macroeconomic conditions and disruptions in the banking sector and credit markets, including inflation and related changes in interest rates and monetary policy; our ability to access sufficient loan funding, including through securitizations, committed capital and other co-investment arrangements, whole loan sales, and warehouse credit facilities; the effectiveness of our credit decisioning models and risk management efforts, including reflecting the impact of macroeconomic conditions on borrowers' credit risk; our ability to retain existing, and attract new, lending partners; our future growth prospects and financial performance; our ability to manage risks associated with the loans on our balance sheet; our ability to improve and expand our platform and products; and our ability to operate successfully in a highly-regulated industry. Moreover, we operate in very competitive and rapidly changing environments, and new risks may emerge from time to time. It is not possible for us to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. Additional information will be available in other future reports that we file with the SEC from time to time, which could cause actual results to vary from expectations.
+
+Key Operating Metrics and Non-GAAP Financial Measures
+
+We define Transaction Volume, Dollars as the total principal of loan originations (or committed amounts for HELOCs) facilitated on our marketplace during the periods presented. We define Transaction Volume, Number of Loans as the number of loan originations (or commitments issued for HELOCs) facilitated on our marketplace during the periods presented. We believe these metrics are good proxies for our overall scale and reach as a marketplace.
+
+We define Conversion Rate as the Transaction Volume, Number of Loans in a period divided by the total number of rate inquiries received that we estimate to be legitimate, which we record when a borrower actively requests a loan offer on our platform. We track this metric to understand the impact of improvements to the efficiency of our borrower funnel on our overall growth.
+
+We define Percentage of Loans Fully Automated as the total number of loans in a given period originated end-to-end with no human involvement required by the Company divided by the Transaction Volume, Number of Loans in the same period. Under this definition, “originated end-to-end” means (i) from initial rate request to final funding for personal loans, including small dollar loans, and (ii) from initial rate request to loan approval for auto loans and HELOCs, due to certain jurisdictions’ local requirements and external dependencies that require human action prior to funding.
+
+To derive Contribution Profit, we subtract the sum of borrower acquisition costs as well as borrower verification and servicing costs from revenue from fees, net. To calculate Contribution Margin we divide Contribution Profit by revenue from fees, net.
+
+We calculate Adjusted EBITDA as net income (loss) adjusted to exclude stock-based compensation expense and certain payroll tax expenses, depreciation and amortization, expense on convertible notes, provision for income taxes, gain on debt extinguishment and reorganization expenses. We calculate Adjusted EBITDA Margin as Adjusted EBITDA divided by total revenue. Adjusted EBITDA and Adjusted EBITDA Margin include interest expense from corporate debt and warehouse credit facilities which is incurred in the course of earning corresponding interest income.
+
+Reconciliation tables of the most comparable GAAP financial measures to the non-GAAP financial measures used in this press release are included below. (Financial statement tables omitted for brevity - see source URL for full GAAP/non-GAAP reconciliation tables, balance sheet, income statement, and cash flow statement.)
+
+View source version on businesswire.com: https://www.businesswire.com/news/home/20260505427465/en/
+
+Investors
+
+Sonya Banerjee
+ir@upstart.com
+
+Press
+
+Eric Smith
+press@upstart.com
+
+Source: Upstart Holdings, Inc.

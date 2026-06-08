@@ -1,0 +1,61 @@
+SOURCE: https://www.reddit.com/r/investing/comments/1taucyi/upstart_is_a_deeply_undervalued_credit_ai/
+SCRAPED: 2026-06-07
+SUBREDDIT: r/investing
+POST: Upstart is a deeply undervalued credit AI infrastructure platform with immense profitable revenue growth
+POSTED: ~27 days ago (early-mid May 2026, just after Q1 2026 earnings on 2026-05-05)
+========================================================================
+
+TITLE: Upstart is a deeply undervalued credit AI infrastructure platform with immense profitable revenue growth
+AUTHOR: TargetBan
+SUBREDDIT: r/investing · 27d ago
+
+POST BODY:
+Upstart is a fully automated AI company with immensely deep value and profitable revenue growth
+
+I last made an AMD post 3 months ago before it went parabolic in ValueInvesting, highlighting that AMD has a .7 peg ratio, stating AMD was the best value and growth stock, since then AMD almost tripled from the price.
+
+Upstart is in a similar boat to AMD was in 2024, where the company is completely discounted from relevance, and has a .21 peg ratio currently. Meanwhile Upstart has reiterated insanely bullish guidance for 35% cagr with 21% ebitda guidance for the next 3 years.
+
+Upstart's Market cap is currently 2.75 billion with immense room to grow. Upstart is a B2B2C, with Loan applications hitting record highs.
+
+Their ai model fully automates 90% loans with 5x risk separation with 43% more approvals than fico. Banks are increasingly relying upon upstart as their partner to make loans safety and with higher volume.
+
+Upstart also Applied for a bank charter which will further reduce costs and provide flexibility with ~2028 approval.
+
+Upstart is unprecedented deep value for an AI company at just .21 peg ratio.
+
+Long term, Upstart has legitimate 10x+ potential, and will triple - quadruple in less than 2 years from baseline execution, not to mention bank approval. The demand for an edge in lending will increase other lenders reliance on upstart.
+
+They have 4B in committed capital recently, and a previous lender renewed and increased the amount. Former ceo retired, promoted the ml engineer founder to ceo, and just bought 5 million worth of stock last week at $31. The stocks trading at $28.7 atm. The current ceo bought 4m worth back in February at $39.31.
+
+The AI advantages that upstart has gives it a decade lead over others. This is a future sp500 company in the making, and ceo Paul Gu has stated clearly he is looking to maximize shareholder value.
+
+TLDR: intrinsic value is almost 3x lower than it will be in just 1.5 years. I've bought in this week after their latest earnings reiterated guidance. Growth is being prioritized, and the company has made it clear they're looking to increase stock price with share buybacks as recent as $31. The shares have 33% short interest even while the company and founders keep buying back shares.
+
+Revenue goals are to 10x, and their AI automation advantages will make Upstart highly profitable.
+
+------------------------------------------------------------------------
+COMMENTS:
+
+Suspicious_Place1270 · 27d ago · 3 points
+so, it's selling a system to calculate loan safety/loan approval, it's not a credit company?
+
+Odd-Gear3376 · 27d ago · 3 points
+PEG ratio is quite an interesting argument, however, one would say that it has never been a problem for Upstart since they are not in technology but in lending, hence susceptible to credit cycle dynamics. As soon as interest rates started increasing, their business model ceased to work and capital sources disappeared immediately.
+The AI moat is very much legitimate but business model risk persists regardless since they are not a direct lender and thus rely heavily on market conditions remaining favorable for both their investors and financial institutions partnering with them.
+I do think that CEO buying is a positive signal, I won't deny it. However, AMD comparison is a bit too far-fetched in my opinion since they have been in operation for decades now and enjoy monopolistic positions in specific markets.
+
+audi27tt · 26d ago · 1 point
+A few issues I'd flag:
+No one trusts these guys. They've flip flopped the strategy a number of times over the years.
+Last year I think it was Q3 earnings call they said growth slowed due to their AI model flagging credit risk. That never materialized, no competitors saw it, and seemed to be a false positive but they refused to acknowledge it as false positive? Strange messaging.
+Funding, tbh I'm not across the latest structure but I'd be worried about funding with the issues we're seeing in private credit and the fact that appetite for unproven consumer credit could disappear quickly if macro pressure on the consumer continues to rise.
+Anyway those are a few of my concerns, I'd stay away until more proven but I guess that's the opportunity.
+
+saboteursolotario · 25d ago · 1 point
+Downfinish*
+Resilient company, but their boom only occurred because there was a need to process loans faster during COVID. Also, minimum reserve requirement was 0. We were at the height of printing and near 0 interest rates.
+No other condition will provide Upstart the same stock value.
+I think people are too quick to delude themselves in thinking previous performance is an indicator of future performance without considering the variables that allowed it to perform so well in the past.
+It was black swan event that allowed this black swan to happen.
+Frankly, your run is over. Given consumers are being hit hard, UPST will be hit even harder.

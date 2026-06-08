@@ -1,0 +1,36 @@
+SOURCE: https://www.reddit.com/r/investing/search/?q=upstart&sort=top&t=year
+SCRAPED: 2026-06-07
+SUBREDDIT: r/investing
+QUERY: upstart (top, past year)
+NOTE: Original query "upstart UPST" returned zero results; simplified to "upstart".
+========================================================================
+
+Skip to main content
+upstart - Reddit Search!
+Posts | Comments | Media
+Top · Past year
+Show results from all of Reddit
+
+How the AI bubble is going to pop
+r/investing · 28d ago
+59 votes · 162 comments
+
+Enova International (ENVA): AI-Driven Fintech Powerhouse with Strong Growth Potential
+r/investing · 7mo ago
+2 votes · 0 comments
+
+UpStart Holding iopening another lending agreement with Castlelake LP
+r/investing · 6mo ago
+1 vote · 5 comments
+
+Upstart is a deeply undervalued credit AI infrastructure platform with immense profitable revenue growth
+r/investing · 27d ago
+0 votes · 5 comments
+
+Subreddit: Created Mar 15, 2008 · Public · 693K members · 11K online
+
+POST URLS FOUND:
+https://www.reddit.com/r/investing/comments/1t9txw5/how_the_ai_bubble_is_going_to_pop/
+https://www.reddit.com/r/investing/comments/1ow4sds/enova_international_enva_aidriven_fintech/
+https://www.reddit.com/r/investing/comments/1p6bb76/upstart_holding_iopening_another_lending/
+https://www.reddit.com/r/investing/comments/1taucyi/upstart_is_a_deeply_undervalued_credit_ai/

@@ -1,0 +1,94 @@
+TITLE: Beaten down names with double digit growth
+AUTHOR: rbwlines
+SUBREDDIT: r/investing
+URL: https://old.reddit.com/r/investing/comments/1q0paqu/beaten_down_names_with_double_digit_growth/
+
+=== POST ===
+These are beaten-down names with double digits growth. I am wondering if you think any of these names can rebound in 2026. I am sure some of them will. Personally I am holding TTD and MNDY.
+
+Symbol	Sector	Perf % YTD	Revenue Growth (2024 YoY)	TTM Rev Growth	Market Cap
+LULU	Consumer non-durables	-45.53%	10.07%	8.70%	$25.44B
+HUBS	Technology services	-43.08%	21.07%	19.20%	$21.02B
+TTD	Technology services	-68.12%	25.63%	20.80%	$18.36B
+DECK	Consumer non-durables	-49.46%	16.22%	15.40%	$15.11B
+MANH	Technology services	-36.25%	12.23%	11.50%	$10.44B
+BAH	Commercial services	-34.91%	12.36%	12.10%	$10.23B
+CHYM	Finance	-41.47%	24.92%	23.10%	$9.43B
+OC	Process industries	-34.78%	13.41%	12.80%	$9.20B
+MORN	Technology services	-35.57%	11.60%	10.90%	$8.94B
+MOH	Health services	-41.17%	19.31%	18.50%	$8.92B
+DUOL	Technology services	-46.38%	40.84%	38.40%	$8.10B
+SFM	Retail trade	-37.52%	12.90%	12.20%	$7.76B
+MNDY	Technology services	-38.00%	33.21%	31.50%	$7.49B
+CORT	Health technology	-31.25%	39.94%	37.20%	$7.38B
+CAVA	Consumer services	-48.24%	32.25%	23.50%	$6.81B
+PSN	Technology services	-33.01%	24.03%	14.10%	$6.58B
+GTLB	Technology services	-34.34%	30.93%	28.40%	$6.32B
+KNTK	Industrial services	-37.06%	22.46%	19.80%	$5.83B
+BLSH	Technology services	-57.92%	114.78%	27.60%	$5.71B
+WIX	Technology services	-51.49%	12.74%	12.40%	$5.70B
+FOUR	Commercial services	-40.39%	29.86%	25.20%	$5.58B
+BILL	Technology services	-36.51%	13.36%	13.80%	$5.46B
+S	Technology services	-33.66%	32.25%	18.20%	$5.10B
+CMG	Consumer services	-39.13%	14.61%	14.20%	$4.89B
+STUB	Technology services	-46.63%	29.46%	15.10%	$4.68B
+ELF	Consumer non-durables	-39.97%	28.28%	32.50%	$4.53B
+OS	Technology services	-35.64%	30.54%	12.60%	$4.48B
+UPST	Finance	-30.01%	23.94%	24.50%	$4.25B
+SOUN	Technology services	-51.31%	84.62%	78.20%	$4.19B
+LEGN	Health technology	-33.82%	120.08%	65.10%	$3.98B
+ARX	Finance	-42.63%	105.60%	18.40%	$3.63B
+FLY	Electronic technology	-68.04%	10.06%	21.20%	$3.56B
+CRVL	Finance	-39.49%	12.61%	11.80%	$3.47B
+SHAK	Consumer services	-37.80%	15.18%	16.50%	$3.47B
+LCID	Consumer durables	-65.12%	35.71%	15.20%	$3.43B
+MARA	Technology services	-48.60%	69.38%	68.40%	$3.40B
+ASAN	Technology services	-33.93%	10.94%	17.60%	$3.25B
+BRBR	Health technology	-64.62%	16.05%	24.30%	$3.17B
+FRPT	Consumer non-durables	-58.89%	27.16%	26.10%	$2.97B
+ETOR	Technology services	-49.59%	42.08%	21.40%	$2.94B
+GLOB	Technology services	-69.77%	15.26%	19.20%	$2.88B
+BWIN	Finance	-38.29%	13.99%	11.50%	$2.85B
+LRN	Consumer services	-37.86%	17.90%	10.80%	$2.85B
+TENB	Technology services	-41.04%	12.68%	14.20%	$2.81B
+RELY	Commercial services	-39.07%	33.85%	22.10%	$2.88B
+CRGY	Energy minerals	-43.43%	23.01%	13.40%	$2.76B
+ITGR	Health technology	-41.10%	10.62%	12.70%	$2.75B
+RUM	Technology services	-51.50%	17.94%	45.20%	$2.75B
+CBZ	Commercial services	-38.48%	13.97%	11.40%	$2.74B
+IPAR	Consumer non-durables	-35.90%	10.22%	12.80%	$2.72B
+GSHD	Finance	-31.70%	20.37%	18.50%	$2.71B
+INSP	Health technology	-50.87%	28.49%	21.50%	$2.68B
+ALKT	Technology services	-37.72%	26.06%	23.20%	$2.42B
+VIA	Technology services	-34.07%	35.67%	10.50%	$2.35B
+CIVI	Energy minerals	-42.04%	49.65%	12.40%	$2.31B
+SRPT	Health technology	-82.46%	52.97%	48.50%	$2.26B
+RARE	Health technology	-45.58%	29.01%	27.50%	$2.22B
+CHA	Consumer non-durables	-65.54%	163.20%	158.20%	$2.14B
+SM	Energy minerals	-52.73%	13.33%	12.50%	$2.14B
+RXRX	Health technology	-40.81%	32.00%	29.80%	$2.13B
+NOG	Energy minerals	-43.10%	13.46%	12.80%	$2.10B
+RXO	Technology services	-47.73%	15.86%	14.60%	$2.07B
+PAYO	Commercial services	-44.25%	17.64%	16.50%	$2.00B
+(... additional rows omitted ...)
+
+=== COMMENTS ===
+[slashinvestor]: Thank you for this list. Edit: WTH people think I am a bot? I am actually thankful for this list. There are some interesting picks and I will go through the list in detail.
+
+[EPMD_]: Lists like this remind me not to try to pick individual companies.
+
+[explorer_soul99]: Fair point, but the data shows stock-picking CAN work if you're systematic: "Beaten down + growth" screen today: SQ 42.2% below high, 12.2x P/E; PYPL 33.7%, 14.8x; NFLX 28.2%, 44.7x; CMG 26.8%, 34.5x. If you bought PYPL at 34% below high with 15x P/E and 17% margins, you're buying a profitable company at pessimistic prices. The key is having the data to filter. Most stock-pickers fail because they buy stories, not numbers.
+
+[ALMessenger]: It can definitely go badly but so can indexes that become so heavily weighted to a small number of companies. If you want to invest in something where optimism about future growth isn't a significant driver you need to diverge from the pack - not easy at the moment but these beaten down companies seem worth considering.
+
+[rbwlines]: Yeah CAVA is interesting here too. If Supreme Court strikes down tariffs, I can see these names rebound rather quickly.
+
+[rbwlines]: CAVA serves mostly Mediterranean food which requires specific ingredients that are difficult to source domestically. Additionally, around 50% of the US vegetable and 40% of fruits come from Mexico which were also impacted by tariffs. When you run a restaurant, you need specific equipment which mostly comes from China.
+
+[Nutcase168]: how much of TTD's growth is sustainable with the way the advertising landscape keeps shifting? I've been burned before holding onto tech names that looked great on paper but couldn't adapt fast enough. Also LULU being down 45% is wild to me. Anyone actually holding DUOL? The growth numbers look insane.
+
+[rbwlines]: If (a big IF) competition fears are overblown which I believe are to some extent, TTD has a long runway as an independent DSP. Open internet is growing, and Ad dollar pie will continue to grow. If you are a big brand you would be hesitant to hand over your data to the walled gardens like Amazon so I believe TTD will remain a key player. The market is pricing in low double digit growth but if the company reaccelerates its growth, then the stock will rebound.
+
+[rbwlines]: I'm putting my money where I see fear. I believe the market isn't right in thinking SaaS companies are going down because of AI. Working with AI still requires a great deal of technical skill and knowledge where SaaS companies sitting on top of LLMs can simplify implementation of AI into work processes. Historically, great companies with double digit growth (fully aware of survivorship bias) do well the next year when they were down over 30% or more during the previous year.
+
+[Maktrades68]: if you bought all these stocks you'd be down -10% as of today.

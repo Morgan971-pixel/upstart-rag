@@ -1,0 +1,50 @@
+SOURCE: https://www.reddit.com/r/stocks/search/?q=upstart+UPST+earnings&sort=top&t=year
+SCRAPED: 2026-06-07
+SUBREDDIT: r/stocks
+QUERY: upstart UPST earnings (top, past year)
+========================================================================
+
+Skip to main content
+upstart UPST earnings - Reddit Search!
+Posts | Comments | Media
+Top · Past year
+Show results from all of Reddit
+
+Help me gather the courage to finally bite the bullet and let go of the mistakes I made years ago
+r/stocks · 5mo ago
+52 votes · 65 comments
+
+some of my current bullish positions. lets see how it plays out.
+r/stocks · 2mo ago
+46 votes · 26 comments
+
+UPST could be 100 within a week
+r/stocks · 24d ago
+38 votes · 48 comments
+
+SalesForce: A Legacy Tech Trying To Reinvent Itself With Agentic AI
+r/stocks · 1y ago
+19 votes · 18 comments
+
+Seeking Alpha Article - 5 Most Shorted Stocks
+r/stocks · 4mo ago
+13 votes · 21 comments
+
+Fintech sector still unfairly punished despite broader market back to near all time highs
+r/stocks · 2mo ago
+1 vote · 33 comments
+
+Assuming NVDA can maintain 215bn rev is proposterous
+r/stocks · 3mo ago
+0 votes · 10 comments
+
+Subreddit: Created Jun 27, 2008 · Public · 1M members · 19K online
+
+POST URLS FOUND:
+https://www.reddit.com/r/stocks/comments/1qa6ptu/help_me_gather_the_courage_to_finally_bite_the/
+https://www.reddit.com/r/stocks/comments/1smusir/some_of_my_current_bullish_positions_lets_see_how/
+https://www.reddit.com/r/stocks/comments/1td2mme/upst_could_be_100_within_a_week/
+https://www.reddit.com/r/stocks/comments/1m1woga/salesforce_a_legacy_tech_trying_to_reinvent/
+https://www.reddit.com/r/stocks/comments/1r7k36m/seeking_alpha_article_5_most_shorted_stocks/
+https://www.reddit.com/r/stocks/comments/1sltgva/fintech_sector_still_unfairly_punished_despite/
+https://www.reddit.com/r/stocks/comments/1rwpoch/assuming_nvda_can_maintain_215bn_rev_is/
